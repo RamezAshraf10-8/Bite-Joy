@@ -75,11 +75,7 @@ The project is organized into the following packages:
 ---
 
 ## 🚀 Installation & Setup
-
-1.  **Clone the Repository**
-    ```bash
-    git clone [https://github.com/YourUsername/BiteJoy.git](https://github.com/720-hz/BiteJoy.git)
-    ```
+1. **Download the files from the Github**
 
 2.  **Open in Android Studio**
     * Open Android Studio -> File -> Open -> Select the cloned folder.
