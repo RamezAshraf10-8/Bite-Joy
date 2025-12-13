@@ -1,0 +1,17 @@
+<resources>
+    <!-- App Name and General Strings -->
+    <string name="app_name">Bite Joy</string>
+    <string name="slogan">Shared and delightful, for an easy and enjoyable food ordering experience.</string>
+
+    <!-- Google Web Client ID -->
+    <string name="default_web_client_id">224027477308-jseai99m8mgnsopvomocn4t3dm651ljl.apps.googleusercontent.com</string>
+
+    <!-- Facebook Login Config -->
+    <!-- ACTION REQUIRED: REPLACE 'YOUR_APP_ID' with your actual Facebook App ID -->
+    <string name="facebook_app_id">877829281248118</string>
+
+    <!-- ACTION REQUIRED: REPLACE 'YOUR_CLIENT_TOKEN' with your actual Facebook Client Token -->
+    <string name="facebook_client_token">07dfaa43d98da6f46e10a9c8b6cb58be</string>
+
+    <string name="fb_login_protocol_scheme">fb877829281248118</string>
+</resources>
