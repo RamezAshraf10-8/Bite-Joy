@@ -78,7 +78,7 @@ The project is organized into the following packages:
 
 1.  **Clone the Repository**
     ```bash
-    git clone [https://github.com/YourUsername/BiteJoy.git](https://github.com/YourUsername/BiteJoy.git)
+    git clone [https://github.com/YourUsername/BiteJoy.git](https://github.com/720-hz/BiteJoy.git)
     ```
 
 2.  **Open in Android Studio**
