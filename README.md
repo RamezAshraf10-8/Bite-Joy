@@ -106,7 +106,6 @@ The project is organized into the following packages:
 |:-----------:|:-----------:|:-----------:|
 | <img src="screenshots/home.png" width="200"> | <img src="screenshots/detail.png" width="200"> | <img src="screenshots/admin.png" width="200"> |
 
-*(Note: Add your screenshots to a folder named `screenshots` in your repo to make them visible here)*
 
 ---
 
